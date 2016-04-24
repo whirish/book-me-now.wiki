@@ -1,4 +1,4 @@
-# Welcome to the book-me-now wiki!
+# Welcome to the Book Me Now wiki!
 
 ## Introduction
 This app is primitive and doesn't claim to be fancy - but it works. It also has no ads, is completely free and does not track your information, your contacts' info nor share any of this with anyone. You might say it's ugly, you might say there are many obvious enhancements to make it more useful, but know that until I get more help or demand, for now it is what it is. Log an issue if you'd like to see something improved.
