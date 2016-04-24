@@ -11,6 +11,12 @@ This app only works with Google calendars.
 This code could be compiled and deployed to just about any platform but for now I've only done iOS and Android. If you want more platforms, send me a note.
 
 ## Usage
+* Launch the app
+* Log in with your Google account
+* Hold the scanner over the QR code
+* Tap a time to create a new booking (note both you and the shared resource will show as "Busy")
+
+## Setup
 * If you don't already have a calendar defined for your shared resource, follow Google's instructions for [creating a calendar](https://support.google.com/calendar/answer/44105?hl=en) for a "shared space" as Google calls.
 * Once created, or with a pre-existing calendar: In the "My calendars" section click the down arrow to the right of your new calendar's name ![](https://storage.googleapis.com/support-kms-prod/B636BBA932316E8AA0279B134E70AC27995C)> Calendar settings. 
 * From the settings page look for "**Calendar Address:**". It should be a very long email address like "abcv6pet3kglppppxy0lmi22rmblj2xyz@group.calendar.google.com".
